@@ -1,0 +1,8 @@
+Department,EmployeeCount,AverageAge,MedianMonthlyIncome,AverageTenure,AttritionRate
+Finance,150,33.91,54225.5,7.96,4.67
+Human Resources,129,34.45,48793.0,7.88,9.3
+Information Technology,342,34.75,72508.5,7.75,9.06
+Marketing,154,35.24,48900.5,8.21,5.19
+Operations,259,34.24,45571.0,7.97,10.04
+Research and Development,191,34.84,65051.0,7.7,8.38
+Sales,275,34.94,71301.0,7.72,11.27

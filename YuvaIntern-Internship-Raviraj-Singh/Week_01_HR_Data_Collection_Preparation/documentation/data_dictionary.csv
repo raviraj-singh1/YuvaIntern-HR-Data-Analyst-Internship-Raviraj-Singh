@@ -1,0 +1,23 @@
+Column,Description,Type,Rule
+EmployeeID,Unique synthetic employee code,Text,Unique key
+Age,Age in years,Integer,18–65
+Gender,Gender category,Category,Female/Male/Non-binary/Prefer not to say
+Department,Business function,Category,Seven defined departments
+JobRole,Job title,Category,Role within department
+JobLevel,Seniority band,Category,Entry/Associate/Senior/Manager
+EducationLevel,Education category,Category,High School through Doctorate
+HireDate,Date employee joined,Date,YYYY-MM-DD; unknown remains blank
+YearsAtCompany,Tenure at 8 Dec 2026,Decimal,Non-negative years
+MonthlyIncome,Monthly income amount,Integer,Positive; currency unspecified
+JobSatisfaction,Satisfaction rating,Integer,1–4
+WorkLifeBalance,Work-life rating,Integer,1–4
+PerformanceRating,Performance rating,Integer,1–4
+OverTime,Overtime status,Category,Yes/No
+WorkArrangement,Work arrangement,Category,On-site/Hybrid/Remote
+TrainingHoursLastYear,Training hours last year,Integer,0–365
+AbsenceDaysLastYear,Absence days last year,Integer,0–365
+PromotedLast5Years,Promotion indicator,Category,Yes/No
+Attrition,Simulated attrition indicator,Category,Yes/No
+EmploymentStatus,Employment status,Category,Active/Former
+TenureBand,Derived tenure group,Category,Generated during cleaning
+IncomeBand,Derived income group,Category,Generated during cleaning

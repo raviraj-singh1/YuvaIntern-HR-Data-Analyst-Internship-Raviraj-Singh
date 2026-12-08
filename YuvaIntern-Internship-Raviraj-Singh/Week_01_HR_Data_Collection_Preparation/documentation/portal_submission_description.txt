@@ -1,0 +1,13 @@
+Student: Raviraj Singh
+Organization: YuvaIntern
+Submission date: 08/12/2026
+
+This project completes the Week 1 internship task on HR Data Collection and Preparation. I prepared a reproducible synthetic Human Resources dataset containing 1,500 unique employee records and 20 original attributes. The cleaned dataset contains 22 columns because two analytical fields, TenureBand and IncomeBand, are added during preprocessing. The fields describe employee demographics, department, job role, job level, education, hire date, tenure, monthly income, satisfaction, work-life balance, performance rating, overtime, work arrangement, training, absences, promotion history, attrition and employment status.
+
+The dataset is simulated for educational use and does not contain real employee records or represent an actual company. The raw file includes deliberately introduced data-quality issues so that the preparation process can be demonstrated: missing values, inconsistent capitalization and spaces, text in a numeric field, negative tenure, invalid rating values, non-positive income and duplicate employee IDs.
+
+I used Python with Pandas and NumPy. First, I imported and inspected the file using head(), shape, info(), describe(), missing-value counts and duplicate checks. I removed duplicate EmployeeID records while retaining the first occurrence. I standardized text fields and mapped department labels to an approved list. I converted numeric columns with safe parsing and converted HireDate to a date type. I applied validation rules for age, income, tenure, rating scales, training hours and absence days. Invalid values were marked missing rather than accepted as valid.
+
+Missing numerical values were replaced with their column median, and missing categorical values were replaced with their mode for this introductory exercise. Unknown hire dates were retained as blank because inventing dates would create false information. I generated tenure and income bands, exported the cleaned CSV, and created a data dictionary, data-quality report, numerical summary and department-level summary.
+
+The deliverables include raw and cleaned datasets, a reproducible Python script, a detailed methodology report and supporting CSV documentation. All results are descriptive results from synthetic data and must not be interpreted as real workforce findings or causal evidence.

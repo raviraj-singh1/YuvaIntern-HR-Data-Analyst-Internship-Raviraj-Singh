@@ -1,0 +1,9 @@
+Check,Result,Explanation
+Raw rows,1512,"1,500 generated rows plus 12 duplicate rows"
+Raw columns,20,20 original fields
+Duplicate employee IDs removed,12,First record retained
+Clean rows,1500,Unique synthetic employees
+Clean columns,22,20 original plus 2 derived fields
+Duplicate IDs remaining,0,Expected zero
+Missing cells remaining,15,Unknown hire dates retained
+Attrition rate,8.73%,Synthetic descriptive statistic
